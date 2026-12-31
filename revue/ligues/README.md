@@ -15,5 +15,5 @@ Avant ; après en hébreu ; après en anglais.
 De gauche à droite : lien ouvert avant, après ; avertissement avant de lancer ; refus après le lancement.
 ![Lien](3-lien-et-porte-fermee-he.png)
 
-## 4. E-mail de relance (proposition, rien n'est envoyé)
+## 4. E-mail de relance (proposition, rien n'est envoyé) : une langue par destinataire
 ![E-mail](4-courriel-de-relance.png)
